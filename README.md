@@ -1,2 +1,2 @@
 # Matrix_Inversion_by_Gauss
-В этом репозитории реализованы обращение матрицы методом Гаусса (обычная и многопоточная реализации)
+This repository contains implementations of matrix inversion using the Gauss method (both standard and multiprocessing versions).
